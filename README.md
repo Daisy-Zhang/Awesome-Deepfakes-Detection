@@ -118,6 +118,7 @@ This repository only collects papers related to Deepfake Detection. If you are a
 * **Deepware**: [Website](https://deepware.ai/)
 * **Baidu Security**: [Website](http://weishi.baidu.com/product/deepfake)
 * **DeepReal**: [Website](https://deepfakes.real-ai.cn/)
+* **RAIW Source Classify**: Open-set 10-provider AI image detector & source-pipeline classifier (Apache-2.0, 67 MB CPU ONNX, 0% FPR on non-AI traps). [Github](https://github.com/wiltodelta/raiw-source-classify) [Hugging Face](https://huggingface.co/wiltodelta/raiw-source-classify) [Leaderboard](https://huggingface.co/spaces/wiltodelta/ai-image-detector-leaderboard)
 
 
 
